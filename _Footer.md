@@ -1,1 +1,1 @@
-[Like](https://github.com/FrontEndDev-Arhan/food__blog "give a like")
+Give a thumbsup [Like it](https://github.com/FrontEndDev-Arhan/food__blog "give a like")
